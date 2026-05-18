@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1779065757 source:/home/kali/Documents/Algoritmos y Estructura de Datos/Practica/Ejercicios/ListaDoblementeEnlazada/main.c
+	<stdio.h>
+	<stdlib.h>
+	"ListaDoblementeEnlazada.h"
+
+1779065429 source:/home/kali/Documents/Algoritmos y Estructura de Datos/Practica/Ejercicios/ListaDoblementeEnlazada/ListaDoblementeEnlazada.c
+	"ListaDoblementeEnlazada.h"
+
+1779065409 /home/kali/Documents/Algoritmos y Estructura de Datos/Practica/Ejercicios/ListaDoblementeEnlazada/ListaDoblementeEnlazada.h
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+
